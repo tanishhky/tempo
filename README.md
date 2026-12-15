@@ -1,19 +1,12 @@
 <p align="center">
-  <img src="docs/icon.png" width="128" alt="Tempo icon">
-</p>
-
-<h1 align="center">Tempo</h1>
-
-<p align="center">
-  A minimal study timer for the macOS menu bar.<br>
-  No account, no ads, no analytics, no cloud.
+  <img src=".github/readme/banner.svg" width="100%" alt="Tempo. A minimal study timer for the macOS menu bar, with a permanent ledger of everything you study. No account, no ads, no analytics, no cloud.">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/macOS-14%2B-111111?logo=apple&logoColor=white" alt="macOS 14+">
-  <img src="https://img.shields.io/badge/SwiftUI-native-F05138?logo=swift&logoColor=white" alt="Native SwiftUI">
-  <img src="https://img.shields.io/badge/network-your%20own%20phone%20only-6366F1" alt="Network: your own phone only">
-  <img src="https://img.shields.io/badge/dependencies-0-16A34A" alt="No dependencies">
+  <img src="https://img.shields.io/static/v1?label=macOS&message=14%2B&color=2A2140&labelColor=0B0A11&style=flat-square" alt="macOS 14+">
+  <img src="https://img.shields.io/static/v1?label=SwiftUI&message=native&color=2A2140&labelColor=0B0A11&style=flat-square" alt="Native SwiftUI">
+  <img src="https://img.shields.io/static/v1?label=network&message=your%20own%20phone%20only&color=2A2140&labelColor=0B0A11&style=flat-square" alt="Network: your own phone only">
+  <img src="https://img.shields.io/static/v1?label=dependencies&message=0&color=2A2140&labelColor=0B0A11&style=flat-square" alt="No dependencies">
 </p>
 
 ![Tempo counting down a focus session from the menu bar](docs/hero.jpg)
@@ -327,3 +320,7 @@ build.sh              Compiles and bundles Tempo.app; --install copies it to /Ap
 There is no Xcode project and there are no dependencies.
 `build.sh` calls `swiftc` directly, and the Mac app builds with the Command Line Tools alone.
 Run the phone app's tests with `cd android && ./gradlew testDebugUnitTest`.
+
+<br>
+
+<p align="center"><sub>Tanishk Yadav · <a href="https://www.tanishkyadav.me">tanishkyadav.me</a></sub></p>
